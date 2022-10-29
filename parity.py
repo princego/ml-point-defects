@@ -10,8 +10,8 @@ plt.figure(figsize=(6,6))
 font = {'family': 'Arial', 'size': 14}
 plt.rc('font', **font)
 
-plt.plot(data['target'], data['prediction'],'o') # plots train set
-plt.plot(data1['target'], data1['prediction'],'o') # plots test set
+plt.plot(data['target'], data['prediction'],'o', label='Train set') # plots train set
+plt.plot(data1['target'], data1['prediction'],'o', label='Test set') # plots test set
 
 # To plot 45 degree line
 min=-2 # min value in your data
@@ -20,6 +20,7 @@ line=np.linspace(min,max,100)
 plt.plot(line, line, 'k-', linewidth=0.5) 
 
 plt.xlim(min,max); plt.ylim(min,max) # setting the same limits as 45 degree line
+plt.legend()
 
 plt.xlabel('Prediction')
 plt.ylabel('Target')
