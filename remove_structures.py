@@ -1,3 +1,4 @@
+# This script gathers the structures both < 15 eV and > 15 eV (outliers) to their respective directories
 import pandas as pd
 import shutil
 
