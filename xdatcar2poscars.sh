@@ -16,7 +16,7 @@ do
 	begin_line=$(($(($linesPerStr * $i))+1))
 	end_line=$(($linesPerStr * $(($i+1))))
 
-	sed -n $begin_line,$(($end_line))p topRemoved > POSCAR
-	cat top POSCAR >intStructs/POSCAR$i
-	rm POSCAR
+	sed -n $begin_line,$(($end_line))p topRemoved > POSCAR_temp
+	cat top POSCAR_temp >intStructs/POSCAR$i
+	rm POSCAR_temp
 done
