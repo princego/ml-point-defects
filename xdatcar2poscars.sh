@@ -20,3 +20,5 @@ do
 	cat top POSCAR_temp >intStructs/POSCAR$i
 	rm POSCAR_temp
 done
+rm top
+rm topRemoved
