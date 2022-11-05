@@ -38,5 +38,4 @@ plt.figtext(0.55,0.25, 'Train_MAE = %4.2f eV' % (train_mae))
 plt.figtext(0.55,0.21,  'Test_MAE  = %4.2f eV' % (test_mae))
 plt.figtext(0.55,0.17, 'Val_MAE   = %4.2f eV' % (val_mae))
 
-
 plt.savefig('parity.pdf',bbox_inches='tight')
