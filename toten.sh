@@ -1,8 +1,6 @@
 #!/bin/bash
 rm en
 rm enUO
-rm merged
-rm enDiff
 
 #B=`pwd`
 B="/scratch/bell/pgollap/34_ZB_native_defects"
