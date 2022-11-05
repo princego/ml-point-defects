@@ -2,7 +2,7 @@
 # when the XDATCAR file has just atoms moving, not the cell volume (i.e. ISIF=2 condition)
 #B=`pwd`
 B="/scratch/bell/pgollap/34_ZB_native_defects2"
-for ((  n = 1;  n <= 2;  n++  ))
+for ((  n = 1;  n <= 312;  n++  ))
 do
         A=`head -$n $B/scripts/sysAB | tail -1 | cut -f 1`
         C=`head -$n $B/scripts/sysDefect | tail -1 | cut -f 1`
