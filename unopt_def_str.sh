@@ -1,0 +1,12 @@
+#!/bin/bash
+#B=`pwd`
+B="/scratch/bell/pgollap/34_ZB_native_defects2"
+for ((  n = 1;  n <= 312;  n++  ))
+do
+        A=`head -$n $B/scripts/sysAB | tail -1 | cut -f 1`
+        C=`head -$n $B/scripts/sysDefect | tail -1 | cut -f 1`
+        D=`head -$n $B/scripts/sysNum | tail -1 | cut -f 1`
+
+        cd $B/$A/$C/NeutralUO
+        cp POSCAR $B/unopt_def_str/$D-$A-$C-POSCAR0.vasp
+done  
