@@ -10,4 +10,7 @@ do
 
         cd $B/$A/$C/NeutralUO
         cp POSCAR $B/unopt_def_str/$D-$A-$C-POSCAR0.vasp
+        
+        # writes the names of all defect structutres
+        echo $D-$A-$C-POSCAR0.vasp >> $B/unopt_def_str/names_unopt_str
 done  
