@@ -1,4 +1,5 @@
 #!/bin/bash
+# This script gathers all the unoptimized defect structures (POSCARs)
 #B=`pwd`
 B="/scratch/bell/pgollap/34_ZB_native_defects2"
 for ((  n = 1;  n <= 312;  n++  ))
