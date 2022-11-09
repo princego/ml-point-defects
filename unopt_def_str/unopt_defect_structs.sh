@@ -2,6 +2,7 @@
 # This script gathers all the unoptimized defect structures (POSCARs)
 #B=`pwd`
 B="/scratch/bell/pgollap/34_ZB_native_defects2"
+mkdir $B/unopt_def_str
 for ((  n = 1;  n <= 312;  n++  ))
 do
         A=`head -$n $B/scripts/sysAB | tail -1 | cut -f 1`
